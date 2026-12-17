@@ -33,3 +33,7 @@ Required upstream toolchain (per upstream compilation guide): Android SDK 36, An
 3. Prototype Liquid Glass in a small isolated Android UI component.
 4. Integrate and test the effect screen by screen without changing message/network behavior.
 5. Produce and test the modified APK on the target device.
+
+## Build validation
+
+The baseline Android APK workflow is triggered by changes to this README or its workflow file. This commit validates the corrected Android SDK setup action.
